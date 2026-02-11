@@ -35,7 +35,7 @@ Check out my technical articles on [Medium](https://medium.com/@magdalenamgero)
   - Mentored by Google engineers on advanced DS&A concepts
 
 - **Software Engineering Fellowship** - The Marcy Lab School, 2022–2023
-  - 2,000+ hours of full-stack training
+  - Intensive full-stack training with focus on React and JavaScript
   - Led peer workshops and community mentoring
 
 ## Featured Project
@@ -50,4 +50,3 @@ Check out my technical articles on [Medium](https://medium.com/@magdalenamgero)
 - 🌐 [Portfolio](magdalenagero.com)
 - 💼 [LinkedIn](www.linkedin.com/in/magdalena-may-gero)
 - 📧 magdalenamgero@gmail.com
-- 📝 [Medium](https://medium.com/@magdalenamgero)
