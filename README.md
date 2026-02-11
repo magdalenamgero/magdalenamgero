@@ -1,4 +1,4 @@
-# Hi, I'm Magdalena May Gero 👋
+# Hi, I'm Magdalena Gero 👋
 
 Software Engineer specializing in frontend development with TypeScript, React, and Next.js.
 
