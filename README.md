@@ -6,11 +6,11 @@ Software Engineer specializing in frontend development with TypeScript, React, a
 
 I'm passionate about building accessible, user-friendly web applications and teaching others to code. Currently working as a Web Development Intern at Aras Digital Products, where I contribute to production applications across aerospace, education, and internal tooling.
 
-- 🔭 Currently working on production web apps using TypeScript and Next.js
-- 🌱 Learning advanced software engineering concepts through Google's G-SWEP program
-- 👩‍🏫 Former Lead Instructor for the Amazon Launch Pre-Apprenticeship Program
-- 💡 Achieved 100% student retention and 92.3% "Excellent" feedback ratings as an instructor
-- 🏆 Recognized in the Genius Logicus International Logic & Mathematics Competition
+- Currently working on production web apps using TypeScript and Next.js
+- Learning advanced software engineering concepts through Google's G-SWEP program
+- Former Lead Instructor for the Amazon Launch Pre-Apprenticeship Program
+- Achieved 100% student retention and 92.3% "Excellent" feedback ratings as an instructor
+- Recognized in the Genius Logicus International Logic & Mathematics Competition
 
 ## Tech Stack
 
