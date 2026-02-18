@@ -1,16 +1,7 @@
 # Hi, I'm Magdalena Gero 👋
 
 Software Engineer specializing in frontend development with TypeScript, React, and Next.js.
-
-## About Me
-
-I'm passionate about building accessible, user-friendly web applications and teaching others to code. Currently working as a Web Development Intern at Aras Digital Products, where I contribute to production applications across aerospace, education, and internal tooling.
-
-- Currently working on production web apps using TypeScript and Next.js
-- Learning advanced software engineering concepts through Google's G-SWEP program
-- Former Lead Instructor for the Amazon Launch Pre-Apprenticeship Program
-- Achieved 100% student retention and 92.3% "Excellent" feedback ratings as an instructor
-- Recognized in the Genius Logicus International Logic & Mathematics Competition
+I'm passionate about building accessible, user-friendly web applications and teaching others to code. Currently working as a Trainee Software Engineer (React Native) at GlobalLogic, where I’m contributing to a large-scale, production product used at scale as part of a diverse, international engineering team.
 
 ## Tech Stack
 
@@ -31,12 +22,8 @@ Check out my technical articles on [Medium](https://medium.com/@magdalenamgero)
 ## Education & Fellowships
 
 - **Google Software Engineering Program (G-SWEP)** - 2024–2025
-  - Selected 3x through competitive CodeSignal process
-  - Mentored by Google engineers on advanced DS&A concepts
 
 - **Software Engineering Fellowship** - The Marcy Lab School, 2022–2023
-  - Intensive full-stack training with focus on React and JavaScript
-  - Led peer workshops and community mentoring
 
 ## Featured Project
 
